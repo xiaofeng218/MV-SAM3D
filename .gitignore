@@ -1,0 +1,138 @@
+# ============================================
+# MV-SAM3D .gitignore
+# ============================================
+
+# ============================================
+# Development Notes (not to upload)
+# ============================================
+DEV_NOTES.md
+
+# ============================================
+# Debug/Analysis Scripts
+# ============================================
+scripts/debug/
+
+# ============================================
+# Model Weights (too large)
+# ============================================
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# ============================================
+# Output Results
+# ============================================
+visualization/
+*.glb
+*.ply
+*.obj
+*.stl
+
+# ============================================
+# DA3 and Data (root level only)
+# ============================================
+da3_outputs/
+/data/
+examples/
+
+# ============================================
+# Media / Datasets / Heavy artifacts
+# ============================================
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.webp
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.flv
+*.wmv
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.onnx
+*.pb
+*.weights
+.gradio/
+volume_render/debug_visuals/
+volume_render/render_result/
+third_party/haptic/
+
+# ============================================
+# Log Files
+# ============================================
+*.log
+logs/
+
+# ============================================
+# Python Cache
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ============================================
+# Jupyter Notebook
+# ============================================
+.ipynb_checkpoints
+notebook/gaussians/
+notebook/meshes/
+notebook/images/
+
+# ============================================
+# IDE
+# ============================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ============================================
+# System Files
+# ============================================
+.DS_Store
+Thumbs.db
+
+# ============================================
+# Environment
+# ============================================
+.env
+.venv
+env/
+venv/
+ENV/
+
+# ============================================
+# Temporary Files
+# ============================================
+tmp/
+temp/
+*.tmp
+*.bak
